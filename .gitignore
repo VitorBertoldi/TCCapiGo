@@ -1,0 +1,29 @@
+# Binaries
+server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build directories
+bin/
+dist/
+
+# Go build artifacts
+*.out
+*.prof
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+*.coverprofile
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
